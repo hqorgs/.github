@@ -1,0 +1,34 @@
+<p align="center">
+  <a href="https://hqorgs.com"><img src="./hqorgs.svg" alt="HQ Orgs" width="96" height="96"></a>
+</p>
+
+<h1 align="center">HQ Orgs</h1>
+
+<p align="center">
+  Open source tools for running software in production.<br>
+  Five products, each one on its own, all MIT licensed and built on <a href="https://stacksjs.com">Stacks</a>.
+</p>
+
+<p align="center">
+  <a href="https://hqorgs.com">hqorgs.com</a>
+</p>
+
+## The products
+
+| | Product | What it does | Site | Source |
+|---|---|---|---|---|
+| <img src="https://bughq.org/favicon.svg" width="24" height="24" alt=""> | **BugHQ** | Error tracking. Captures production errors, groups duplicates into issues and shows their impact. | [bughq.org](https://bughq.org) | [hqorgs/bughq](https://github.com/hqorgs/bughq) |
+| <img src="https://loghq.org/favicon.svg" width="24" height="24" alt=""> | **LogHQ** | Log management. Ship structured logs over HTTP, then search, filter and correlate them. | [loghq.org](https://loghq.org) | [hqorgs/loghq](https://github.com/hqorgs/loghq) |
+| <img src="https://statushq.org/favicon.svg" width="24" height="24" alt=""> | **StatusHQ** | Status pages and uptime monitoring: HTTP, TLS, DNS, domain expiry, heartbeats and more. | [statushq.org](https://statushq.org) | [hqorgs/statushq](https://github.com/hqorgs/statushq) |
+| <img src="https://analyticshq.org/favicon.svg" width="24" height="24" alt=""> | **AnalyticsHQ** | Privacy-first web analytics on Postgres. | [analyticshq.org](https://analyticshq.org) | [hqorgs/analyticshq](https://github.com/hqorgs/analyticshq) |
+| | **CommsHQ** | Email and SMS campaigns, automation, publishing and commerce marketing for creators. | [commshq.org](https://commshq.org) | [hqorgs/commshq](https://github.com/hqorgs/commshq) |
+
+## How they fit together
+
+- **Separate by design.** Every product has its own accounts, keys and plans. Use one, or all five.
+- **Self-hostable.** Each repository deploys to a server you own.
+- **Wired into Stacks.** A new Stacks app ships with the environment keys for BugHQ, LogHQ, AnalyticsHQ and StatusHQ, ready to fill in.
+
+## Contributing
+
+Issues and pull requests are welcome in each product's repository.
