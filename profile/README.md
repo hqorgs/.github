@@ -6,7 +6,7 @@
 
 <p align="center">
   Open source tools for running software in production.<br>
-  Five products, each one on its own, all MIT licensed and built on <a href="https://stacksjs.com">Stacks</a>.
+  Six products, each one on its own, all open source and built on <a href="https://stacksjs.com">Stacks</a>.
 </p>
 
 <p align="center">
@@ -22,12 +22,14 @@
 | <img src="https://statushq.org/favicon.svg" width="24" height="24" alt=""> | **StatusHQ** | Status pages and uptime monitoring: HTTP, TLS, DNS, domain expiry, heartbeats and more. | [statushq.org](https://statushq.org) | [hqorgs/statushq](https://github.com/hqorgs/statushq) |
 | <img src="https://analyticshq.org/favicon.svg" width="24" height="24" alt=""> | **AnalyticsHQ** | Privacy-first web analytics on Postgres. | [analyticshq.org](https://analyticshq.org) | [hqorgs/analyticshq](https://github.com/hqorgs/analyticshq) |
 | | **CommsHQ** | Email and SMS campaigns, automation, publishing and commerce marketing for creators. | [commshq.org](https://commshq.org) | [hqorgs/commshq](https://github.com/hqorgs/commshq) |
+| <img src="https://hq.support/favicon.svg" width="24" height="24" alt=""> | **HQ.support** | Customer support: a shared inbox, an embeddable messenger, tickets and knowledge. | [hq.support](https://hq.support) | [hqorgs/hq.support](https://github.com/hqorgs/hq.support) |
 
 ## How they fit together
 
-- **Separate by design.** Every product has its own accounts, keys and plans. Use one, or all five.
+- **Separate by design.** Every product has its own accounts, keys and plans. Use one, or all six.
 - **Self-hostable.** Each repository deploys to a server you own.
-- **Wired into Stacks.** A new Stacks app ships with the environment keys for BugHQ, LogHQ, AnalyticsHQ and StatusHQ, ready to fill in.
+- **Open source.** Five are MIT licensed and HQ.support has an MIT core.
+- **Wired into Stacks.** A new Stacks app ships with an environment key for each product, ready to fill in.
 
 ## Contributing
 
