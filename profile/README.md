@@ -23,7 +23,7 @@
 | <img src="./logos/analyticshq.svg" width="24" height="24" alt=""> | **AnalyticsHQ** | Privacy-first web analytics on Postgres. | [analyticshq.org](https://analyticshq.org) | [hqorgs/analyticshq](https://github.com/hqorgs/analyticshq) |
 | <img src="./logos/commshq.svg" width="24" height="24" alt=""> | **CommsHQ** | Email and SMS campaigns, automation, publishing and commerce marketing for creators. | [commshq.org](https://commshq.org) | [hqorgs/commshq](https://github.com/hqorgs/commshq) |
 | <img src="./logos/hq-support.svg" width="24" height="24" alt=""> | **HQ.support** | Customer support: a shared inbox, an embeddable messenger, tickets and knowledge. | [hq.support](https://hq.support) | [hqorgs/hq.support](https://github.com/hqorgs/hq.support) |
-| <img src="./logos/mapshq.svg" width="24" height="24" alt=""> | **MapsHQ** | Address typeahead and geocoding for North America and Europe, built on open address data. | In development | [hqorgs/mapshq](https://github.com/hqorgs/mapshq) |
+| <img src="./logos/mapshq.svg" width="24" height="24" alt=""> | **MapsHQ** | Address typeahead and geocoding for North America and Europe, built on open address data. In development. | [mapshq.org](https://mapshq.org) | [hqorgs/mapshq](https://github.com/hqorgs/mapshq) |
 
 ## How they fit together
 
