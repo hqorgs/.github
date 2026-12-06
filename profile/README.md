@@ -6,7 +6,7 @@
 
 <p align="center">
   Open source tools for running software in production.<br>
-  Seven products, each one on its own, all built on <a href="https://stacksjs.com">Stacks</a>.
+  Seven products, each one on its own, all open source and built on <a href="https://stacksjs.com">Stacks</a>.
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 - **Separate by design.** Every product has its own accounts, keys and plans. Use one, or all seven.
 - **Self-hostable.** Each repository deploys to a server you own.
-- **Open source.** Five are MIT licensed and HQ.support has an MIT core. MapsHQ is in development, with its source public.
+- **Open source.** Six are MIT licensed and HQ.support has an MIT core.
 - **Wired into Stacks.** A new Stacks app ships with an environment key for each product, ready to fill in.
 
 ## Contributing
